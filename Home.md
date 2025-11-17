@@ -18,8 +18,8 @@ Verification activities, themes and contributors are identified in the table bel
 | Massimo Bonavita (ECMWF)? | Assess dynamical balance. | Falsification | ? |
 | Martin Köheler (DWD) | Focus on SYNOP and surface/TOA fluxes including precip and water and energy budget. | Falsification | ? |
 | Maren Höver (Oxford Univ.)? | Test generalizability of AI models swapping lat-lon. | Falsification | ? |
-
 | Bobby Antonio (Oxford Univ.), Dom Brunet (ECCC), Barbara Casati (ECCC), Greg Skok (Ljubljana Univ.) | FSS, Brier Div SS, SSIM, … compare discriminatory power and ranking of different scores. | Spatial | ? |
+
 | Barbara Casati (ECCC), Marion Mittermaier (UK Met Office), Sebastian Lerch (Marburg Univ.)? Joel Stein, Fabien Stoop, Maxime Taillardat (Meteo France)? | Neighbourhood CRPS (Stein and Stoop, 2023) versus potential CRPS (Gneiting et al 2025 arxiv). | Spatial | ? |
 | Leo Separovic (ECCC), Cristian Lussana (MetNorway), Barbara Casati (ECCC) | Spectral analysis -  spherical harmonics and global wavelets – amplitude and phase error, activity and correlation as orthogonal metrics [refer to Leo Separovic presentation]; assessment of scale structure and effective resolution. | Spatial | ? |
 | Greg Skok (Ljubljana Univ.)? Chris Subich (ECCC)? | Test PAD on anomalies / precipitation vs IMERG; apply A-MASE, DAS, optical flow and other morphing techniques? | Spatial | ? |
