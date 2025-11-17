@@ -32,7 +32,7 @@ Verification activities, themes and contributors are identified in the table bel
 | Ankur Srivastava (IITM) | Monsoon depressions, extreme rainfall and heat. | Tropical Meteorology | ? |
 | Fanglin Yang, Wei Li, Xiaqiong Zhou and Jun Wang (NOAA) | MJO, Monsoon Index. | Tropical Meteorology | ? |
 | Zhuo Wang, Hui Yu, Hongyan Zhu (TMR) | Convectively coupled equatorial waves and other tropical processes. | Tropical Meteorology (SP1+SP2) | ? |
-| Debbie Hudson (BoM+WGSIP), Mohau Mateysi (CSIR) | Evaluation of results related to the sub-seasonal timescale processes (e.g., MJO, SAM, monsoon … ) | Sub-seasonal (SP2) | ? |
+| Debbie Hudson (BoM & WGSIP), Mohau Mateysi (CSIR) | Evaluation of results related to the sub-seasonal timescale processes (e.g., MJO, SAM, monsoon … ) | Sub-seasonal (SP2) | ? |
 
 
 
