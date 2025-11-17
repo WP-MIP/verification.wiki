@@ -9,3 +9,6 @@ Verification activities are coordinated at a high level by the Joint Working Gro
 Verification themes and contributors are identified in the table below.  The progress of individual activities is tracked using tasks in the [WP-MIP verification and analysis project](https://github.com/orgs/WP-MIP/projects/2).
 
 ... add table of verif activities here ...
+
+{| Contributors || Research questions and plan || Theme || Github issue |-
+Linus Magnusson (ECMWF) || Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, against obs. (This addresses dataset incestuousness). || Traditional verification || |}
