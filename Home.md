@@ -24,6 +24,9 @@ Verification activities, themes and contributors are identified in the table bel
 | Greg Skok (Ljubljana Univ.)? Chris Subich (ECCC)? | Test PAD on anomalies / precipitation vs IMERG; apply A-MASE, DAS, optical flow and other morphing techniques? | Spatial | ? |
 | Nick Loveday (BoM, lead) + all spatial contributors? | Do spatial verification methods reproduce human judgment? Compare objective with subjective verification. | Spatial (overarching project) | [26](https://github.com/WP-MIP/.github/issues/26) |
 | Nick Loveday (BoM), Romain Pic (Geneva Univ.) | Compute Taggart’s threshold weighted consistent scores; ROC; Extremal Dependence Indices (EDI, SEDI); … | Extremes | ? |
-| Amy McGovern (Brightband). | Identify case studies and display verification in Extreme Weather Bench (EWB). | Extremes | ? |
+| Amy McGovern (Brightband) | Identify case studies and display verification in Extreme Weather Bench (EWB). | Extremes | ? |
 | Linus Magnusson (ECMWF), Inna Polichtchouk (ECMWF) | Identify case studies for ECMWF extreme event catalogue for the study period (2024). | Extremes | ? |
-| all extremes contributors? | Identify extreme weather case studies, rank the models with different scores? Does the verification reproduce human judgment? | Extremes (overarching project) | ? |
+| all extremes contributors? | Identify extreme weather case studies, rank the models with different scores? Does the objective verification reproduce human judgment? | Extremes (overarching project) | ? |
+| Stephen Haddad and Duncan Ackerly (UK Met Office) | Extratropical cyclone tracking and evaluation | Extratropical cyclones | ? |
+| Anumeha Dube (JWGFVR+NCMRWF, India), Guomin Chen (Shanghai Typhoon Institute), Masashi Ujiie (JMA), Mohau Mateysi (CSIR), Jan-Huey Chen (GFDL) | Tropical cyclones verification, including: (along and cross) track error; intensity error; categorical statistics based on hits and near hits (misses and false alarms), for position; Landing time and position. | Tropical cyclones | ? |
+
