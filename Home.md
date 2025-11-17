@@ -12,11 +12,14 @@ Verification activities, themes and contributors are identified in the table bel
 | :----------- | :-------------------------------------------------------------------------------- | :------------ | -------: |
 | Linus Magnusson (ECMWF), Inna Polichtchouk (ECMWF) | Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, and against observations. This study addresses dataset incestuousness. | Traditional verification | ? |
 | TBD | Repeat traditional verification but separating stationary versus transient weather, for sample and ERA5 climatology (the latter to quantify sensitivity to different climatologies). | Traditional verification | ? |
-| Linus Magnusson (ECMWF)? Sabrina Wahl (DWD)? Felix Fundel (DWD)? | Error backtracking – do AI and NWP models bust concurrently? Identify regions / variables where AI better / worse than NWP: can we identify the source? | Explainability | ? |
+| Linus Magnusson (ECMWF)? Sabrina Wahl (DWD)? Felix Fundel (DWD)? | Error backtracking – do AI and NWP models bust concurrently? Identify regions / variables where AI prediction performs better / worse than NWP prediction: can we identify the source? | Explainability | ? |
 | Felix Fundel (DWD) | Work towards a list of collected un-physical behaviors of AI models & how to monitor this operationally (both for trivial and less trivial physical behaviors). | Falsification | ? |
-| Zied Ben Bouallegue (ECMWF), Marion Mittermaier (UK Met Office) Barbara Casati (ECCC) | Develop methodologies to assess physical coherence; Multivariate analysis, variable inter-relationships consistency in AI models. | Falsification | ? |
+| Zied Ben Bouallegue (ECMWF), Marion Mittermaier (UK Met Office), Barbara Casati (ECCC) | Develop methodologies to assess physical coherence; Multivariate analysis, variable inter-relationships consistency in AI models. | Falsification | ? |
 | Massimo Bonavita (ECMWF)? | Assess dynamical balance. | Falsification | ? |
-| Martin Köheler (DWD) | Focus on SYNOP and surface/TOA fluxes including precip and water and energy budget | Falsification | ? |
+| Martin Köheler (DWD) | Focus on SYNOP and surface/TOA fluxes including precip and water and energy budget. | Falsification | ? |
 | Maren Höver (Oxford Univ.)? | Test generalizability of AI models swapping lat-lon. | Falsification | ? |
-
-
+| Bobby Antonio (Oxford Univ.), Dom Brunet (ECCC), Barbara Casati (ECCC), Greg Skok (Ljubljana Univ.) | FSS, Brier Div SS, SSIM, … compare discriminatory power and ranking of different scores. | Spatial | ? |
+| Barbara Casati (ECCC), Marion Mittermaier (UK Met Office), Sebastian Lerch (Marburg Univ.)? Joel Stein, Fabien Stoop, Maxime Taillardat (Meteo France)? | Neighbourhood CRPS (Stein and Stoop, 2023) versus potential CRPS (Gneiting et al 2025 arxiv). | Spatial | ? |
+| Leo Separovic (ECCC), Cristian Lussana (MetNorway), Barbara Casati (ECCC) | Spectral analysis -  spherical harmonics and global wavelets – amplitude and phase error, activity and correlation as orthogonal metrics [refer to Leo Separovic presentation]; assessment of scale structure and effective resolution. | Spatial | ? |
+| Greg Skok (Ljubljana Univ.)? Chris Subich (ECCC)? | Test PAD on anomalies / precipitation vs IMERG; apply A-MASE, DAS, optical flow and other morphing techniques? | Spatial | ? |
+| Nick Loveday (lead) + all spatial contributors | Do spatial verification methods reproduce human judgment? Compare objective with subjective verification. | Spatial (overarching project) | ? |  
