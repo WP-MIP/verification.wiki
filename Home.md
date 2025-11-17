@@ -1,5 +1,3 @@
-
-***
 # Verification within the WP-MIP Project
 
 Verification of physically based, AI and hybrid models is an essential component of the WP-MIP project.  The techniques developed and refined within WP-MIP will help to identify the strengths and weaknesses of the existing generation of prediction systems for short- and medium-range forecasts.  This information will be used to develop guidance for national meteorological and hydrological centres around the development, testing and deployment of the next generation of models through the WMO Integrated Processing and Prediction Systems (WIPPS).
