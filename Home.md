@@ -13,9 +13,8 @@ Verification themes and contributors are identified in the table below.  The pro
 ... add table of verif activities here ...
 
 {| class="wikitable" 
-|+ Table summarizing WP-MIP verification activities 
-|-
-! Contributors !! Research questions and plan !! Theme !! Github issue 
+| Table summarizing WP-MIP verification activities |-
+| Contributors | Research questions and plan | Theme | Github issue |- 
 |-
 | Linus Magnusson (ECMWF) || Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, against obs. (This addresses dataset incestuousness). || Traditional verification 
 |}
