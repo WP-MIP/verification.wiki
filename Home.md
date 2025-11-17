@@ -6,12 +6,14 @@ Verification activities are coordinated at a high level by the Joint Working Gro
 
 # Verification Activities
 
-Verification themes and contributors are identified in the table below.  The progress of individual activities is tracked using tasks in the [WP-MIP verification and analysis project](https://github.com/orgs/WP-MIP/projects/2).
-
-... add table of verif activities here ...
-
-Table summarizing WP-MIP verification activities 
+Verification activities, themes and contributors are identified in the table below.  The progress of individual activities is tracked using tasks in the [WP-MIP verification and analysis project](https://github.com/orgs/WP-MIP/projects/2).
 
 | Contributors | Research questions and plan | Theme | Github issue |
 | :----------- | :-------------------------------------------------------------------------------- | :------------ | :------- |
-| Linus Magnusson (ECMWF) | Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, and against observations. (This addresses dataset incestuousness). | Traditional verification | ? |
+| Linus Magnusson (ECMWF), Inna Polichtchouk (ECMWF) | Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, and against observations. This study addresses dataset incestuousness. | Traditional verification | ? |
+| TBD | Repeat traditional verification but separating stationary versus transient weather, for sample and ERA5 climatology (the latter to quantify sensitivity to different climatologies). | Traditional verification | ? |
+| Linus Magnusson (ECMWF)? Sabrina Wahl (DWD) ? Felix Fundel (DWD)? | Error backtracking – do AI and NWP models bust concurrently? Identify regions / variables where AI better / worse than NWP: can we identify the source? | Explainability | ? |
+| Felix Fundel (DWD) | Work towards a list of collected un-physical behaviors of AI models & how to monitor this operationally (both for trivial and less trivial physical behaviors) | Falsification | ? |
+
+
+
