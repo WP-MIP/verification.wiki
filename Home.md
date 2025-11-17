@@ -1,3 +1,5 @@
+
+***
 # Verification within the WP-MIP Project
 
 Verification of physically based, AI and hybrid models is an essential component of the WP-MIP project.  The techniques developed and refined within WP-MIP will help to identify the strengths and weaknesses of the existing generation of prediction systems for short- and medium-range forecasts.  This information will be used to develop guidance for national meteorological and hydrological centres around the development, testing and deployment of the next generation of models through the WMO Integrated Processing and Prediction Systems (WIPPS).
@@ -10,5 +12,10 @@ Verification themes and contributors are identified in the table below.  The pro
 
 ... add table of verif activities here ...
 
-{| Contributors || Research questions and plan || Theme || Github issue |-
-Linus Magnusson (ECMWF) || Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, against obs. (This addresses dataset incestuousness). || Traditional verification || |}
+{| class="wikitable" 
+|+ Table summarizing WP-MIP verification activities 
+|-
+! Contributors !! Research questions and plan !! Theme !! Github issue 
+|-
+| Linus Magnusson (ECMWF) || Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, against obs. (This addresses dataset incestuousness). || Traditional verification 
+|}
