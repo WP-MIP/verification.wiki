@@ -16,7 +16,7 @@ Verification activities, themes and contributors are identified in the table bel
 | Felix Fundel (DWD) | Work towards a list of collected un-physical behaviors of AI models & how to monitor this operationally (both for trivial and less trivial physical behaviors). | Falsification | ? |
 | Zied Ben Bouallegue (ECMWF), Marion Mittermaier (UK Met Office), Barbara Casati (ECCC) | Develop methodologies to assess physical coherence; Multivariate analysis, variable inter-relationships consistency in AI models. | Falsification | ? |
 | Massimo Bonavita (ECMWF)? | Assess dynamical balance. | Falsification | ? |
-| Martin Köheler (DWD) | Focus on SYNOP and surface/TOA fluxes including precip and water and energy budget. | Falsification | ? |
+| Martin Köhler (DWD) | Focus on surface/TOA fluxes including precip and water and energy budget. | Falsification | ? |
 | Maren Höver (Oxford Univ.)? | Test generalizability of AI models swapping lat-lon. | Falsification | ? |
 | Bobby Antonio (Oxford Univ.), Dom Brunet (ECCC), Barbara Casati (ECCC), Greg Skok (Ljubljana Univ.) | FSS, Brier Div SS, SSIM, … compare discriminatory power and ranking of different scores. | Spatial | ? |
 | Barbara Casati (ECCC), Marion Mittermaier (UK Met Office), Sebastian Lerch (Marburg Univ.)? Joel Stein, Fabien Stoop, Maxime Taillardat (Meteo France)? | Neighbourhood CRPS (Stein and Stoop, 2023) versus potential CRPS (Gneiting et al 2025 arxiv). | Spatial | ? |
