@@ -4,6 +4,14 @@ Verification of physically based, AI and hybrid models is an essential component
 
 Verification activities are coordinated at a high level by the Joint Working Group for Forecast Verification Research (JWGFVR) to encourage collaboration and avoid duplication of efforts; however, research and development tasks will be led and executed by independent groups of researchers.  Verification activities have been listed independently in the [WP-MIP White Paper](https://docs.google.com/document/d/1d6hh2C2YXvGsqgB6mnjhCEsjjHTHLz_HHqwcyqIX-ug/edit?tab=t.0) and in the outcomes of the VerAIOps Workshop (October 2025).  The purpose of this project is to centralize these streams of coordination so that a single point of reference exists for WP-MIP verification activities.
 
+# Working with WP-MIP Data
+
+The WP-MIP forecast archive is accessible through the "Download Data" button on the [project website](https://www.wcrp-esmo.org/activities/wp-mip).  This provides access to the WP-MIP Data Portal, where all project data can be downloaded following the instructions provided within the portal.  All WP-MIP data is covered by the Collective Commons [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en) license, which provides unlimited access to the data under the condition of attribution to both the originating centre and the WP-MIP project.
+
+As a WMO project, forecasts in the WP-MIP archive are stored in the GRIB2 format.  This international exchange standard is convenient for operational workflows; however, it does not provide the flexibility of more recent data formats.  Fortunately, the ECMWF-supported [earthkit](https://earthkit.ecmwf.int) package makes handling GRIB2 data as xarrays within python extremely easy.
+
+[Instructions for processing WP-MIP data with python](Processing-WPMIP-data-with-python)
+
 # Verification Activities
 
 Verification activities, themes and contributors are identified in the table below.  The progress of individual activities is tracked using tasks in the [WP-MIP verification and analysis project](https://github.com/orgs/WP-MIP/projects/2).
