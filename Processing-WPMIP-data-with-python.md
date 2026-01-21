@@ -1,5 +1,3 @@
-#Processing WP-MIP Data with Python
-
 The GRIB2 file format used to store forecasts in the WP-MIP archive has a long history in international exchanges; however, it is not a format that is easily manipulated with standard tools.  Fortunately, ECMWF supports the [earthkit](https://earthkit.ecmwf.int) package that -- among many other things -- provides easy access to GRIB2-formatted data within python.  Although discussions about potentially mirroring the WP-MIP archive with zarr files are underway, the ECCC-hosted GRIB2 files are currently the only way to access the project dataset.
 
 ## Installing Earthkit
