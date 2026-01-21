@@ -12,7 +12,8 @@ Create a virtual environment with an updated installer
 4. python -m pip install --upgrade pip
 
 Install the earthkit package
-1. pip install earthkit
+
+5. pip install earthkit
 
 ## Reading WP-MIP forecasts
 After downloading a sample data file through the WP-MIP Data Portal (accessible via the "Download Data" button on the [project website](https://www.wcrp-esmo.org/activities/wp-mip)), reading the data and displaying the metadata is accomplished using a simple python script.
