@@ -10,7 +10,7 @@ The WP-MIP forecast archive is accessible through the "Download Data" button on 
 
 As a WMO project, forecasts in the WP-MIP archive are stored in the GRIB2 format.  This international exchange standard is convenient for operational workflows; however, it does not provide the flexibility of more recent data formats.  Fortunately, the ECMWF-supported [earthkit](https://earthkit.ecmwf.int) package makes handling GRIB2 data as xarrays within python extremely easy.
 
-[Instructions for processing WP-MIP data with python](Processing-WPMIP-data-with-python)
+[Instructions for processing WP-MIP data with python](Processing-WP-MIP-data-with-python)
 
 # Verification Activities
 
