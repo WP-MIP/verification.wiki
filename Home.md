@@ -26,7 +26,7 @@ Verification activities, themes and contributors are identified in the table bel
 | Massimo Bonavita (ECMWF)? | Assess dynamical balance. | Falsification | ? |
 | Martin Köhler (DWD) | Focus on surface/TOA fluxes including precip and water and energy budget. | Falsification | ? |
 | Maren Höver (Oxford Univ.)? | Test generalizability of AI models swapping lat-lon. | Falsification | ? |
-| Bobby Antonio (Oxford Univ.), Dom Brunet (ECCC), Barbara Casati (ECCC), Greg Skok (Ljubljana Univ.) | FSS, Brier Div SS, SSIM, … compare discriminatory power and ranking of different scores. | Spatial | ? |
+| Bobby Antonio (Oxford Univ.), Dom Brunet (ECCC), Barbara Casati (ECCC), Greg Skok (Ljubljana Univ.) | FSS, Brier Div SS, SSIM, SBE. Compare discriminatory power and model ranking of different scores. | Spatial | ? |
 | Barbara Casati (ECCC), Marion Mittermaier (UK Met Office), Sebastian Lerch (Marburg Univ.)? Joel Stein, Fabien Stoop, Maxime Taillardat (Meteo France)? | Compare the neighbourhood CRPS (Stein and Stoop, 2023) versus potential CRPS (Gneiting et al 2025 arxiv) for the verification of smooth fields. | Spatial | ? |
 | Leo Separovic (ECCC), Barbara Casati (ECCC), Cristian Lussana (MetNorway), Sebastian Buschow (U.Bonn), Britta Seegebrecht (DWD) | Spectral analysis: spherical harmonics and global wavelets, assess amplitude and phase error separately, activity and correlation as orthogonal metrics, SBE and other statistics with the different spatial filters; assessment of scale structure and effective resolution. | Spatial | ? |
 | Kathryn Newman (NCAR), Michelle Harrold (NCAR) | Test MODE | Spatial | ? |
