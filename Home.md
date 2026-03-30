@@ -20,8 +20,8 @@ Verification activities, themes and contributors are identified in the table bel
 | :----------- | :-------------------------------------------------------------------------------- | :------------ | -------: |
 | Linus Magnusson (ECMWF), Inna Polichtchouk (ECMWF) | Run traditional WIPPS scores, OIC and SIC against own and ECMWF analysis, and against observations. This study addresses dataset incestuousness. | Traditional verification | ? |
 | TBD | Repeat traditional verification but separating stationary versus transient weather, for sample and ERA5 climatology (the latter to quantify sensitivity to different climatologies). | Traditional verification | ? |
-| Linus Magnusson (ECMWF)? Sabrina Wahl (DWD)? Felix Fundel (DWD)? | Error backtracking – do AI and NWP models bust concurrently? Identify regions / variables where AI prediction performs better / worse than NWP prediction: can we identify the source? | Explainability | ? |
-| Sabrina Wahl (DWD) | Identify regions / variables where AI prediction performs better / worse than NWP prediction: can we identify the source? | Falsification | ? |
+| Linus Magnusson (ECMWF) | Error backtracking – do AI and NWP models bust concurrently? | Falsification (explainability) | ? |
+| Sabrina Wahl (DWD), Felix Fundel (DWD) | Identify regions / variables where AI prediction performs better / worse than NWP prediction: can we identify the source? | Falsification (explainability) | ? |
 | Felix Fundel (DWD) | Work towards a list of collected un-physical behaviors of AI models & how to monitor this operationally (both for trivial and less trivial physical behaviors). | Falsification | ? |
 | Zied Ben Bouallegue (ECMWF), Marion Mittermaier (UK Met Office), Barbara Casati (ECCC) | Develop methodologies to assess physical coherence; Multivariate analysis, variable inter-relationships consistency in AI models. | Falsification (physical consistency) | ? |
 | Massimo Bonavita (ECMWF) | Assess dynamical balance. | Falsification (physical consistency) | ? |
