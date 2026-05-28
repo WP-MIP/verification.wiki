@@ -34,7 +34,7 @@ Verification activities, themes and contributors are identified in the table bel
 | Kathryn Newman (NCAR), Michelle Harrold (NCAR) | Test MODE, on anomalies for the smooth fields / continuous variables, and on precipitation vs IMERG | Spatial (distances) | ? |
 | Marion Mittermaier (UK Met Office), Jacob Francis (Imperial college, UK) | Test optimal transport, compare to DAS (Keil and Craig 2007,2009), optical flow (Marzban and Sandgathe, 2010) and other morphing techniques. | Spatial (morphing) | ? |
 | Nick Loveday (BoM, lead) + all spatial contributors? | Do spatial verification methods reproduce human judgment? Compare objective with subjective verification. | Spatial (overarching project) | [Subjective comparison](https://github.com/WP-MIP/.github/issues/26) |
-| Nick Loveday (BoM), Romain Pic (Geneva Univ.) | Compute Taggart’s threshold weighted consistent scores; ROC; Extremal Dependence Indices (EDI, SEDI); … | Extremes | ? |
+| Nick Loveday (BoM), Romain Pic (Geneva Univ.) | Compute threshold weighted scores to evaluate extremes including out of sample events | Extremes | ? |
 | Amy McGovern (Brightband) | Identify case studies and display verification in Extreme Weather Bench (EWB). | Extremes | ? |
 | Linus Magnusson (ECMWF), Inna Polichtchouk (ECMWF) | Identify case studies for ECMWF extreme event catalogue for the study period (2024). | Extremes | ? |
 | all extremes contributors? | Identify extreme weather case studies, rank the models with different scores? Does the objective verification reproduce human judgment? | Extremes (overarching project) | ? |
