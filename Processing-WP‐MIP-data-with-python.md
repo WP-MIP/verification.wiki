@@ -17,7 +17,7 @@ Install the earthkit package
 After downloading a sample data file through the WP-MIP Data Portal (accessible via the "Download Data" button on the [project website](https://www.wcrp-esmo.org/activities/wp-mip)), reading the data and displaying the metadata is accomplished using a simple python script.
 ```
 import earthkit as ek
-ds = ek.data.from_source('file', 'FILE_NAME.grib2').to_xarray()
+ds = ek.data.from_source('file', 'FILE_NAME.grib2').to_xarray(allow_holes=True)
 ds
 ```
 The data is now stored in a python xarray for processing, evaluation and diagnostics.  Note that other array-based formats can be used by replacing the `to_xarray()` with the method of choice.
